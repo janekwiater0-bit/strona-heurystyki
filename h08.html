@@ -3,14 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> Wiater Jan</title>
+    <title>Zasada 08: Estetyka i minimalizm | Mini-wiki</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header class="naglowek-glowny">
-        <div class="logo">Mini-Wiki: UI/UX</div>
+        <a href="index.html" class="logo">Mini-Wiki: UI/UX</a>
+        <button class="przycisk-menu" id="przyciskMenu" aria-label="Otwórz menu" aria-expanded="false">☰</button>
         <nav aria-label="Nawigacja główna">
-            <ul class="linki-nawigacji">
+            <ul class="linki-nawigacji" id="menuGlowne">
                 <li><a href="index.html">10 Zasad</a></li>
                 <li><a href="autor.html">O autorze</a></li>
                 <li><a href="zrodla.html">Źródła</a></li>
@@ -18,72 +19,164 @@
         </nav>
     </header>
 
-    <nav class="okruszki" aria-label="Ścieżka nawigacji">
-        <a href="index.html">Strona główna</a> > 
-        <a href="index.html">10 Zasad</a> > 
-        <span aria-current="page">08. Dbaj o estetykę i umiar</span>
+    <nav class="okruszki" aria-label="Ścieżka nawigacyjna">
+        <a href="index.html">Strona główna</a> &gt; 
+        <span aria-current="page">Zasada 08</span>
     </nav>
 
     <div class="zawartosc-strony">
-        <aside class="nawigacja-boczna">
-            <h3>Spis Zasad</h3>
+        <aside class="nawigacja-boczna" aria-label="Lista heurystyk">
             <ul>
-                <li><a href="h01.html">01. Pokazuj status systemu</a></li>
-                <li><a href="h02.html">02. Zachowaj zgodność z rzeczywistością</a></li>
-                <li><a href="h03.html">03. Daj użytkownikowi pełną kontrolę</a></li>
-                <li><a href="h04.html">04. Trzymaj się standardów i zachowaj spójność</a></li>
-                <li><a href="h05.html">05. Zapobiegaj błędom</a></li>
-                <li><a href="h06.html">06. Pozwalaj wybierać zamiast zmuszać do pamiętania</a></li>
-                <li><a href="h07.html">07. Zapewnij elastyczność i efektywność</a></li>
-                <li><a href="h08.html" class="aktywny">08. Dbaj o estetykę i umiar</a></li>
-                <li><a href="h09.html">09. Pomagaj rozpoznać, zdiagnozować i naprawić błędy</a></li>
-                <li><a href="h10.html">10. Zadbaj o pomoc i dokumentację</a></li>
+                <li><a href="h01.html">01. Widoczność statusu</a></li>
+                <li><a href="h02.html">02. Zgodność z rzeczywistością</a></li>
+                <li><a href="h03.html">03. Kontrola i swoboda</a></li>
+                <li><a href="h04.html">04. Spójność i standardy</a></li>
+                <li><a href="h05.html">05. Zapobieganie błędom</a></li>
+                <li><a href="h06.html">06. Rozpoznawanie zamiast pamięci</a></li>
+                <li><a href="h07.html">07. Elastyczność i efektywność</a></li>
+                <li><a href="h08.html" class="aktywny">08. Estetyka i minimalizm</a></li>
+                <li><a href="h09.html">09. Obsługa błędów</a></li>
+                <li><a href="h10.html">10. Pomoc i dokumentacja</a></li>
             </ul>
         </aside>
 
         <main class="tresc-artykulu">
             <header class="naglowek-artykulu">
                 <span class="plakietka">Zasada 08</span>
-                <h1>Dbaj o estetykę i umiar</h1>
+                <h1>Estetyka i minimalizm</h1>
                 <p class="tlumaczenie-ang">Oryginalnie: <em>Aesthetic and minimalist design</em></p>
             </header>
 
             <section class="opis">
                 <h2>O czym mówi ta zasada?</h2>
-                <p>Dialogi nie powinny zawierać informacji, które są nieistotne lub rzadko potrzebne. Minimalizm to klucz do skupienia uwagi.</p>
+                <p>Interfejsy nie powinny zawierać informacji, które są nieistotne lub rzadko potrzebne. Każda dodatkowa jednostka informacji konkuruje z istotnymi treściami i zmniejsza ich widoczność.</p>
+
+                <h3>Dlaczego to jest ważne?</h3>
+                <p>Minimalizm w UX nie oznacza nudnego, białego projektu – oznacza skupienie na priorytetach. Im więcej zbędnych banerów, ozdobników i tekstów na ekranie, tym dłużej użytkownik szuka tego, po co przyszedł.</p>
+
+                <h3>Kluczowe wytyczne projektowe</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Zasada</th>
+                            <th>Jak wdrożyć w praktyce</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Hierarchia wizualna</strong></td>
+                            <td>Wyróżniaj najważniejsze elementy rozmiarem, kontrastem i odstępami (np. jeden wyraźny przycisk główny).</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Światło (Whitespace)</strong></td>
+                            <td>Zostawiaj wolną przestrzeń między sekcjami – zwiększa to czytelność i obniża zmęczenie wzroku.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Treść bez zbędnych ozdobników</strong></td>
+                            <td>Usuwaj elementy, które nie wspierają celu użytkownika (np. nieczytelne tła za tekstem, nadmiar animacji).</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Stopniowe ujawnianie</strong></td>
+                            <td>Pokazuj na starcie tylko najważniejsze dane, a szczegóły chowaj pod przyciskiem „Więcej” lub w rozwijanych sekcjach.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <div class="pudelko-z-notatka">
+                <h3>Wskazówka projektowa</h3>
+                <p>Strona główna wyszukiwarki Google to klasyczny przykład 8. heurystyki: logo, pole wyszukiwania i dwa przyciski. Zero rozpraszaczy, 100% skupienia na głównym zadaniu.</p>
+            </div>
+
+            <section class="sekcja-galerii">
+                <h2>Przykłady i kontrprzykłady (WWW)</h2>
+                <div class="siatka-przykladow">
+                    <div class="pudelko-przykladu dobry">
+                        <span class="etykieta-statusu">DOBRY PRZYKŁAD</span>
+                        <figure>
+                            <img src="h08.png" alt="Dobry przykład WWW – Zasada 08">
+                            <figcaption><strong>Dobry przykład (WWW):</strong> Minimalistyczna strona główna Google – cała uwaga użytkownika skupia się wyłącznie na polu wyszukiwania.</figcaption>
+                        </figure>
+                    </div>
+
+                    <div class="pudelko-przykladu zly">
+                        <span class="etykieta-statusu">ZŁY PRZYKŁAD</span>
+                        <figure>
+                            <img src="h08-www-zly.png" alt="Zły przykład WWW – Zasada 08">
+                            <figcaption><strong>Zły przykład (WWW):</strong> Przeładowany portal z migającymi banerami, kilkunastoma kolorami czcionek i brakiem wyraźnej hierarchii informacji.</figcaption>
+                        </figure>
+                    </div>
+                </div>
             </section>
 
             <section class="sekcja-galerii">
-                <h2>Przykładowa Ilustracja</h2>
-                <div class="prosty-przyklad">
-                    <img src="h08.png" alt="Minimalistyczna strona główna wyszukiwarki">
-                    <p style="margin-top: 1rem; color: #64748b;">
+                <h2>Przykłady i kontrprzykłady (Mobile)</h2>
+                <div class="siatka-przykladow">
+                    <div class="pudelko-przykladu dobry">
+                        <span class="etykieta-statusu">DOBRY PRZYKŁAD</span>
+                        <figure>
+                            <img src="h08-mobile-dobry.png" alt="Dobry przykład Mobile – Zasada 08">
+                            <figcaption><strong>Dobry przykład (Mobile):</strong> Przejrzysty ekran główny aplikacji z dużymi odstępami, czytelną typografią i ograniczoną liczbą opcji na jednym widoku.</figcaption>
+                        </figure>
+                    </div>
+
+                    <div class="pudelko-przykladu zly">
+                        <span class="etykieta-statusu">ZŁY PRZYKŁAD</span>
+                        <figure>
+                            <img src="h08-mobile-zly.png" alt="Zły przykład Mobile – Zasada 08">
+                            <figcaption><strong>Zły przykład (Mobile):</strong> Zbyt gęsto upakowane przyciski i ściana drobnego tekstu na małym ekranie telefonu, utrudniająca czytanie i trafienie palcem.</figcaption>
+                        </figure>
+                    </div>
+                </div>
             </section>
+
             <nav class="paginacja" aria-label="Nawigacja między zasadami">
-                <a href="h07.html" class="przycisk-poboczny">← 07 </a>
-                <a href="h09.html" class="przycisk-poboczny">09  →</a>
+                <a href="h07.html" class="przycisk-poboczny">← 07</a>
+                <a href="h09.html" class="przycisk-poboczny">09 →</a>
             </nav>
         </main>
     </div>
-        <script>
-document.querySelectorAll('main img').forEach(img => {
-    img.style.cursor = 'zoom-in';
-    img.addEventListener('click', () => {
-        const overlay = document.createElement('div');
-        overlay.style.cssText = 'position:fixed;inset:0;background:rgba(0,0,0,0.9);display:flex;justify-content:center;align-items:center;z-index:10000;cursor:zoom-out;';
-        
-        const fullImg = document.createElement('img');
-        fullImg.src = img.src;
-        fullImg.style.cssText = 'max-width:95vw;max-height:95vh;object-fit:contain;border-radius:6px;';
-        
-        overlay.appendChild(fullImg);
-        document.body.appendChild(overlay);
 
-        const zamknij = () => overlay.remove();
-        overlay.addEventListener('click', zamknij);
-        document.addEventListener('keydown', e => { if (e.key === 'Escape') zamknij(); }, { once: true });
-    });
-});
-</script>
+    <footer class="stopka-glowna">
+        <p>Opracował: Jan Wiater 22992</p>
+    </footer>
+
+    <script>
+        const przyciskMenu = document.getElementById('przyciskMenu');
+        const menuGlowne = document.getElementById('menuGlowne');
+
+        if (przyciskMenu && menuGlowne) {
+            przyciskMenu.addEventListener('click', function() {
+                const czyOtwarte = menuGlowne.classList.toggle('otwarte');
+                przyciskMenu.textContent = czyOtwarte ? '✕' : '☰';
+                przyciskMenu.setAttribute('aria-expanded', czyOtwarte);
+            });
+        }
+
+        const lightbox = document.createElement('div');
+        lightbox.className = 'lightbox';
+        lightbox.style.cssText = 'display:none;position:fixed;inset:0;background:rgba(15,23,42,0.85);z-index:10000;justify-content:center;align-items:center;cursor:zoom-out;';
+        const lightboxImg = document.createElement('img');
+        lightbox.appendChild(lightboxImg);
+        document.body.appendChild(lightbox);
+
+        document.querySelectorAll('main img').forEach(img => {
+            img.style.cursor = 'zoom-in';
+            img.addEventListener('click', () => {
+                if (window.innerWidth <= 767) return;
+                lightboxImg.src = img.src;
+                lightboxImg.alt = img.alt;
+                lightbox.style.display = 'flex';
+            });
+        });
+
+        lightbox.addEventListener('click', () => {
+            lightbox.style.display = 'none';
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') lightbox.style.display = 'none';
+        });
+    </script>
 </body>
 </html>
