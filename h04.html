@@ -129,3 +129,54 @@
                     </div>
                 </div>
             </section>
+
+            <nav class="paginacja" aria-label="Nawigacja między zasadami">
+                <a href="h03.html" class="przycisk-poboczny">← 03</a>
+                <a href="h05.html" class="przycisk-poboczny">05 →</a>
+            </nav>
+        </main>
+    </div>
+
+    <footer class="stopka-glowna">
+        <p>Opracował: Jan Wiater 22992</p>
+    </footer>
+
+    <script>
+        const przyciskMenu = document.getElementById('przyciskMenu');
+        const menuGlowne = document.getElementById('menuGlowne');
+
+        if (przyciskMenu && menuGlowne) {
+            przyciskMenu.addEventListener('click', function() {
+                const czyOtwarte = menuGlowne.classList.toggle('otwarte');
+                przyciskMenu.textContent = czyOtwarte ? '✕' : '☰';
+                przyciskMenu.setAttribute('aria-expanded', czyOtwarte);
+            });
+        }
+
+        const lightbox = document.createElement('div');
+        lightbox.className = 'lightbox';
+        lightbox.style.cssText = 'display:none;position:fixed;inset:0;background:rgba(15,23,42,0.85);z-index:10000;justify-content:center;align-items:center;cursor:zoom-out;';
+        const lightboxImg = document.createElement('img');
+        lightbox.appendChild(lightboxImg);
+        document.body.appendChild(lightbox);
+
+        document.querySelectorAll('main img').forEach(img => {
+            img.style.cursor = 'zoom-in';
+            img.addEventListener('click', () => {
+                if (window.innerWidth <= 767) return;
+                lightboxImg.src = img.src;
+                lightboxImg.alt = img.alt;
+                lightbox.style.display = 'flex';
+            });
+        });
+
+        lightbox.addEventListener('click', () => {
+            lightbox.style.display = 'none';
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') lightbox.style.display = 'none';
+        });
+    </script>
+</body>
+</html>
